@@ -1,0 +1,17 @@
+{
+  "name": "tiktoklive",
+  "version": "1.0.0",
+  "description": "TikTok Live Chat Reader - 接收 TikTok 直播間即時事件",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js t7vomg9"
+  },
+  "keywords": ["tiktok", "live", "chat", "websocket"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "tiktok-live-connector": "^2.3.0-beta1"
+  }
+}
